@@ -6,7 +6,7 @@
   </a>
   <br><br>
   <a href="https://iqqynous-x.vercel.app">
-    <img src="https://img.shields.io/badge/🌐_Visit_My_Website-iqqynous-x.vercel.app-0EA5E9?style=for-the-badge" alt="Website"/>
+    <img src="https://img.shields.io/badge/🌐_Visit_My_Website-iqqynous--x.vercel.app-0EA5E9?style=for-the-badge" alt="Website"/>
   </a>
 </p>
 
